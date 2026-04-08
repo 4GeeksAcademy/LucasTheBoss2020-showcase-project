@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexis Rivera - Visual Artist</title>
+    <link rel="stylesheet" href="styles.css">
+        <!-- Schema.org JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+            "@type": "LocalBusiness",
+            "name": "Rivera Art Studio",
+            "url": "https://example.com/",
+            "telephone": "+34-600-000-000",
+            "priceRange": "$$",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Carrer de l'Art 123",
+                "addressLocality": "Barcelona",
+                "addressRegion": "Catalonia",
+                "postalCode": "08001",
+                "addressCountry": "ES"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 41.3851,
+                "longitude": 2.1734
+            },
+            "openingHoursSpecification": {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday"
+                ],
+                "opens": "10:00",
+                "closes": "18:00"
+            },
+      "sameAs": [
+        "https://instagram.com/alexriveraart",
+        "https://twitter.com/alexriveraart"
+      ],
+            "image": "https://example.com/images/studio.jpg",
+            "description": "Rivera Art Studio is a local creative space focused on contemporary visual art, commissions, and immersive installations."
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <nav role="navigation" aria-label="Main Navigation">
+            <ul class="navbar">
+                <li><a href="#about" aria-label="About Me section">About Me</a></li>
+                <li><a href="#career" aria-label="Career section">Career</a></li>
+                <li><a href="#shows" aria-label="Upcoming Shows section">Upcoming Shows</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero min-h-screen flex items-center" role="banner" aria-label="Hero section" tabindex="0">
+            <h1>Alexis Rivera</h1>
+            <p>Contemporary Visual Artist</p>
+            <img src="Photo.jpg" alt="" width="300" height="400">
+        </section>
+        <section id="about" class="full-height min-h-screen flex items-center" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
+            <p>Hello! I'm Alexis Rivera, a visual artist based in Barcelona, Spain. My work explores the intersection of color, emotion, and space through abstract painting and immersive installations. I believe in the power of art to transform everyday experiences and invite viewers into new worlds.</p>
+        </section>
+        <section id="career" class="full-height min-h-screen flex items-center" aria-labelledby="career-heading">
+            <h2 id="career-heading">Career</h2>
+            <p>Since graduating from the Barcelona School of Fine Arts in 2014, I've exhibited in galleries across Europe and collaborated with international artists. My recent projects include the "Chromatic Echoes" series and a public mural for the City of Barcelona.</p>
+        </section>
+        <section id="shows" class="full-height min-h-screen flex items-center" aria-labelledby="shows-heading">
+            <h2 id="shows-heading">Upcoming Shows</h2>
+            <ul>
+                <li><strong>April 10, 2026:</strong> "Vivid Horizons" at ArtSpace Gallery, Madrid</li>
+                <li><strong>June 2, 2026:</strong> "Urban Pulse" at The Modern, Berlin</li>
+                <li><strong>September 15, 2026:</strong> "Color Fields" at L'Atelier, Paris</li>
+            </ul>
+        </section>
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Send a Message</legend>
+
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button type="submit">Send</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Alexis Rivera. All rights reserved.</p>
+    </footer>
+</body>
+</html>
